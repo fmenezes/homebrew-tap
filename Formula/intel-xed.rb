@@ -1,8 +1,8 @@
 class IntelXed < Formula
   desc "Intel X86 Encoder Decoder library"
   homepage "https://intelxed.github.io/"
-  url "https://github.com/intelxed/xed/archive/refs/tags/v2026.08.23.tar.gz"
-  sha256 "4638942b38dabb7825e6340c1804c97e732837739dae375a0ad74314ecac1ffa"
+  url "https://github.com/intelxed/xed/archive/refs/tags/v2026.11.29.tar.gz"
+  sha256 "05801c866648330a7406decca34b217231d4db93e4401fbc8f27277121f0a11c"
   license "Apache-2.0"
   head "https://github.com/intelxed/xed.git", branch: "main"
 
